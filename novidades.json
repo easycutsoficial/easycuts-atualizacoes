@@ -1,10 +1,15 @@
 {
  "conteudo": {
-  "versao": "Beta 0.1",
-  "link": "",
-  "notas": "",
-  "bloqueadas": [],
-  "data": "2026-11-25"
+  "versao": "Beta 0.1.5",
+  "link": "https://drive.google.com/file/d/1QPC9siQF9KgaP962S6g2LVGDBzE_IHUz/view?usp=drive_link",
+  "notas": "Novidades: assista ao corte sem entrar na edição, marque vários cortes de uma vez, lixeira com Desfazer, Exportar dentro da edição, camadas para o CapCut (beta), fila no menu e dicas nos botões. Melhorias: legenda no centro, \"Booyah\" escrito certo, webcam reconhecida melhor e barra de progresso que não volta.",
+  "notas_completas": "NOVIDADES\n- Assista ao corte sem entrar na edição. Use as setas para ir ao próximo.\n- Marque vários cortes e exporte ou apague todos de uma vez.\n- Lixeira com Desfazer.\n- Botão Exportar dentro da edição.\n- Exportar em camadas (beta): o jogo e a webcam saem separados para você editar no CapCut.\n- O vídeo longo agora pode ser editado e exportado.\n- Fila no menu da esquerda: mostra o que está sendo feito e o que vem depois.\n- Dicas ao passar o mouse nos botões, e ícones \"?\" que explicam as opções.\n\nMELHORIAS\n- Legenda bem no centro.\n- \"Booyah\" escrito certo nas lives de Free Fire.\n- A webcam é reconhecida melhor. Quando ela muda de lugar ou some, o corte recebe o aviso \"Revisar enquadramento\".\n- A barra de progresso não volta mais para trás.\n- Nova animação de espera, com uma tesourinha.\n- Escritório animado mais limpo.\n\nSeus projetos e cortes continuam salvos depois de atualizar.",
+  "bloqueadas": [
+   "3",
+   "4",
+   "6"
+  ],
+  "data": "2026-12-18"
  },
- "assinatura": "tdB0iMsc4l98d9qmzLQmLYC6Hae4+bxK9LaJrKfGGL2HIDO4h/HTgrJYnWHud1SPFi7Y3uIkY3TH4U+CPOFWAA=="
+ "assinatura": "4ULJf+mb7cbvhj1xs2whKX1Hm7i5Yw3mGQ9UHvM5phjog2H9r6l5oYxXAkI/8ZF7x+hFJW+KiImfGZVooEyfDA=="
 }
