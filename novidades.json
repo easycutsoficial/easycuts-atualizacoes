@@ -1,9 +1,9 @@
 {
  "conteudo": {
-  "versao": "Beta 0.1.6",
+  "versao": "Beta 0.1.7",
   "link": "https://drive.google.com/file/d/1QPC9siQF9KgaP962S6g2LVGDBzE_IHUz/view?usp=drive_link",
-  "notas": "Novidades: escolha o trecho da live, quantos cortes (1 a 40) e a duração; Localizar momentos pelas palavras que você falou; tipo de conteúdo e jogo; Meu dicionário; Favoritos; espaço no PC com limpeza de lives antigas; Central de Ajuda e Privacidade no menu. Melhorias: dicionário gamer com quase 2 mil palavras. Ajudar a melhorar o EasyCuts é opcional e vem desligado.",
-  "notas_completas": "🚀 Saiu a EasyCuts Beta 0.1.6!\n\nNOVIDADES\n- Escolha o trecho da live: marque o começo e o fim e o EasyCuts baixa e corta só essa parte. Mais rápido e ocupa menos espaço.\n- Escolha quantos cortes quer, de 1 a 40. O programa sugere a quantidade ideal para o tamanho da live.\n- Duração do corte: Automático ou faixas de tempo (até 30 s, 30 a 59 s, 60 a 89 s, 90 s a 3 min). Dá para marcar mais de uma.\n- Localizar momentos: escreva palavras ou frases que você falou na live (ex.: buia, deitei, tem hack na partida) e o EasyCuts dá prioridade a esses momentos.\n- Tipo de conteúdo e jogo: diga se é live de jogo (Free Fire, GTA, CS, Fortnite), podcast, react ou aula, para ele procurar os momentos certos.\n- Meu dicionário: adicione suas gírias e bordões para a legenda e a busca acertarem mais.\n- Favoritos: todos os cortes que você marcou com \"Gostei\", num lugar só.\n- Espaço no PC: veja quanto o EasyCuts está usando e limpe lives antigas sem apagar os cortes prontos.\n- Central de Ajuda e tela de Privacidade no menu.\n\nMELHORIAS\n- Dicionário gamer com quase 2 mil palavras, já dentro do programa.\n- Idioma da fala em Português por padrão, sem confundir com o som do jogo.\n\nPRIVACIDADE\nAgora você pode escolher se quer ajudar a melhorar o EasyCuts enviando dados anônimos de uso. É opcional, vem desligado e não envia vídeos, áudios ou dados pessoais. Você pode mudar quando quiser na tela Privacidade.\n\nCOMO ATUALIZAR\nBaixe e instale por cima, sem desinstalar. Seus projetos, cortes e perfis continuam salvos.",
+  "notas": "Novidades: o aviso de versão nova agora aparece sozinho logo ao abrir o programa, e os Termos de Uso mostram o número da versão certa (o texto não mudou: não precisa aceitar de novo). Vindo da 0.1.5? Você também ganha tudo da 0.1.6: trecho da live, quantos cortes, duração, Localizar momentos, Meu dicionário, Favoritos e espaço no PC.",
+  "notas_completas": "🚀 Saiu a EasyCuts Beta 0.1.7!\n\nNOVIDADES\n- O aviso de versão nova aparece sozinho, logo ao abrir o EasyCuts, sem precisar clicar em \"Procurar\". Sem internet, o programa abre normal e confere de novo depois.\n\nMELHORIAS\n- Os Termos de Uso mostram o número da versão certa. O texto dos Termos não mudou: quem já aceitou não precisa aceitar de novo.\n\nVINDO DA 0.1.5 OU ANTES?\nVocê também ganha tudo da 0.1.6: escolher o trecho da live, quantos cortes (1 a 40) e a duração; Localizar momentos; tipo de conteúdo e jogo; Meu dicionário; Favoritos; espaço no PC com limpeza de lives antigas; Central de Ajuda e Privacidade no menu; e o dicionário gamer com quase 2 mil palavras.\n\nCOMO ATUALIZAR\nBaixe e instale por cima, sem desinstalar. Seus projetos, cortes e perfis continuam salvos.",
   "bloqueadas": [
    "3",
    "4",
@@ -11,5 +11,5 @@
   ],
   "data": "2026-12-20"
  },
- "assinatura": "dJq+m4YwlCbqkRr5YIDSDBCSEfEzDU1Z7P6hdcgyBfUir19mDOaeyxUWrBvEyqFebloTPx+Ihh5cinZiCNJdDQ=="
+ "assinatura": "YUP+IY0YCdg+KWgKpOIpmFZ+in9mhtA3RfAY+1UR7LoFeJ+8reeiJMa4IjXk9eNL+nn1vd4iSDGX9OU9RaM+Cw=="
 }
